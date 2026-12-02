@@ -603,6 +603,786 @@
           "thumb": "images/carros-gta/thumbs/20260919113211_1.jpg"
         }
       ]
+    },
+    {
+      "slug": "construcoes-mine",
+      "title": "Construções Mine",
+      "date": null,
+      "description": null,
+      "images": [
+        {
+          "file": "images/construcoes-mine/2025-02-17_18.04.32.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-17_18.04.32.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_08.33.03.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_08.33.03.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_08.33.08.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_08.33.08.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_14.23.01.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_14.23.01.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_17.32.21.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_17.32.21.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_17.32.28.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_17.32.28.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_17.37.11.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_17.37.11.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_18.14.31.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_18.14.31.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_18.39.54.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_18.39.54.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_18.39.56.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_18.39.56.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_18.42.59.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_18.42.59.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_18.45.45.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_18.45.45.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-20_18.46.22.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-20_18.46.22.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-22_14.52.12.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-22_14.52.12.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-22_15.13.21.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-22_15.13.21.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-22_15.34.26.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-22_15.34.26.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-22_15.57.40.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-22_15.57.40.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-22_15.58.08.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-22_15.58.08.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-22_15.59.25.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-22_15.59.25.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-22_18.11.22.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-22_18.11.22.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-22_18.33.06.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-22_18.33.06.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-23_21.30.26.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-23_21.30.26.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-24_20.02.59.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-24_20.02.59.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-02-25_20.11.45.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-02-25_20.11.45.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-04_14.50.06.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-04_14.50.06.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-06_19.33.13.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-06_19.33.13.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-08_09.05.01.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-08_09.05.01.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-08_09.19.24.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-08_09.19.24.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-08_09.38.44.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-08_09.38.44.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-08_09.38.49.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-08_09.38.49.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-08_10.53.38.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-08_10.53.38.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-08_11.39.35.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-08_11.39.35.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-08_11.39.40.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-08_11.39.40.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-08_12.45.47.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-08_12.45.47.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-09_22.13.18.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-09_22.13.18.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-09_22.17.13.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-09_22.17.13.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-09_22.25.46.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-09_22.25.46.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-03-09_22.27.32.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-03-09_22.27.32.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-07_08.42.53.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-07_08.42.53.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-07_09.07.59.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-07_09.07.59.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-07_09.23.54.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-07_09.23.54.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-08_12.07.13.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-08_12.07.13.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-08_12.48.47.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-08_12.48.47.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-08_12.49.01.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-08_12.49.01.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-09_11.55.12.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-09_11.55.12.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-10_11.58.00.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-10_11.58.00.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-11_12.48.05.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-11_12.48.05.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-11_13.08.21.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-11_13.08.21.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-11_13.09.06.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-11_13.09.06.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-11_14.03.14.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-11_14.03.14.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-13_07.33.19.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-13_07.33.19.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-13_07.36.53.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-13_07.36.53.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-13_07.39.15.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-13_07.39.15.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-13_07.45.22.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-13_07.45.22.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-19_08.10.52.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-19_08.10.52.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-19_09.05.15.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-19_09.05.15.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-19_09.05.16.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-19_09.05.16.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-19_10.59.59.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-19_10.59.59.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-19_11.24.50.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-19_11.24.50.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-19_11.26.35.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-19_11.26.35.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-19_11.28.31.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-19_11.28.31.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-19_23.47.13.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-19_23.47.13.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-20_08.16.33.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-20_08.16.33.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-22_02.14.56.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-22_02.14.56.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-30_16.09.47.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-30_16.09.47.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-04-30_16.09.54.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-04-30_16.09.54.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-02_12.26.50.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-02_12.26.50.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-05_10.00.19.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-05_10.00.19.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-08_10.19.23.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-08_10.19.23.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-08_10.20.15.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-08_10.20.15.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-09_10.37.26.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-09_10.37.26.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-09_11.21.16.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-09_11.21.16.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-09_11.22.39.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-09_11.22.39.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-09_12.49.50.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-09_12.49.50.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-09_13.09.06.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-09_13.09.06.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-09_14.53.03.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-09_14.53.03.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-11_11.03.25.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-11_11.03.25.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-11_11.40.40.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-11_11.40.40.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-05-30_17.35.25.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-05-30_17.35.25.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-10_19.20.08.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-10_19.20.08.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-11_08.19.00.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-11_08.19.00.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_08.33.47.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_08.33.47.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_08.34.03.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_08.34.03.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_08.44.49.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_08.44.49.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_08.49.00.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_08.49.00.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_09.05.37.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_09.05.37.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_09.43.49.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_09.43.49.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_09.48.27.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_09.48.27.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_09.54.52.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_09.54.52.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_09.54.55.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_09.54.55.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_09.58.31.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_09.58.31.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_09.58.33.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_09.58.33.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_10.00.18.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_10.00.18.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_10.00.30.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_10.00.30.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_10.28.00.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_10.28.00.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_10.28.02.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_10.28.02.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_10.29.02.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_10.29.02.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_10.40.32.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_10.40.32.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_11.03.14.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_11.03.14.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_15.04.44.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_15.04.44.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_16.44.08.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_16.44.08.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_16.49.24.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_16.49.24.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_17.15.38.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_17.15.38.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_17.22.22.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_17.22.22.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_17.24.53.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_17.24.53.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_17.25.04.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_17.25.04.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_17.25.07.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_17.25.07.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_18.54.52.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_18.54.52.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_19.13.00.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_19.13.00.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_23.14.29.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_23.14.29.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_23.15.45.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_23.15.45.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_23.23.16.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_23.23.16.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_23.23.32.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_23.23.32.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_23.25.22.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_23.25.22.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-12_23.31.38.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-12_23.31.38.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_01.21.24.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_01.21.24.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_02.16.34.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_02.16.34.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_02.49.14.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_02.49.14.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_02.50.13.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_02.50.13.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_02.50.19.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_02.50.19.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_02.50.21.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_02.50.21.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_03.06.53.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_03.06.53.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_03.29.11.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_03.29.11.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_03.31.07.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_03.31.07.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_05.00.06.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_05.00.06.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_05.01.57.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_05.01.57.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_15.31.19.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_15.31.19.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_20.36.58.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_20.36.58.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_23.13.24.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_23.13.24.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_23.33.53.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_23.33.53.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_23.34.07.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_23.34.07.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-13_23.35.08.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-13_23.35.08.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-14_00.20.39.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-14_00.20.39.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-14_18.12.31.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-14_18.12.31.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-14_18.14.26.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-14_18.14.26.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-15_19.27.41.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-15_19.27.41.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-16_01.32.43.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-16_01.32.43.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-16_01.33.18.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-16_01.33.18.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-16_01.33.26.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-16_01.33.26.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-16_01.35.21.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-16_01.35.21.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-16_01.36.58.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-16_01.36.58.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-16_15.54.14.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-16_15.54.14.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-16_15.54.16.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-16_15.54.16.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-16_16.07.25.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-16_16.07.25.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_00.31.32.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_00.31.32.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_05.30.00.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_05.30.00.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_05.30.07.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_05.30.07.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_05.30.37.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_05.30.37.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_05.32.31.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_05.32.31.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_05.44.15.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_05.44.15.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_05.46.24.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_05.46.24.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_05.55.41.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_05.55.41.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_05.59.07.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_05.59.07.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_06.00.34.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_06.00.34.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_10.10.32.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_10.10.32.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-17_22.31.12.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-17_22.31.12.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_20.40.47.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_20.40.47.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_22.13.30.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_22.13.30.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_22.13.59.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_22.13.59.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_22.16.18.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_22.16.18.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_22.18.35.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_22.18.35.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_22.31.24.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_22.31.24.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_22.36.50.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_22.36.50.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_22.36.58.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_22.36.58.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_22.38.05.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_22.38.05.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_22.41.24.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_22.41.24.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_22.49.55.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_22.49.55.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-18_22.50.49.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-18_22.50.49.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-20_14.32.21.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-20_14.32.21.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-20_22.03.49.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-20_22.03.49.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-21_10.03.29.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-21_10.03.29.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-21_10.34.47.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-21_10.34.47.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-21_10.34.47_2.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-21_10.34.47_2.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-21_12.22.53.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-21_12.22.53.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-21_12.23.25.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-21_12.23.25.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-21_12.26.50.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-21_12.26.50.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-21_12.28.17.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-21_12.28.17.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-21_12.47.55.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-21_12.47.55.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-22_22.52.42.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-22_22.52.42.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-24_16.59.48.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-24_16.59.48.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-24_17.37.50.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-24_17.37.50.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-24_17.53.44.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-24_17.53.44.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-24_18.21.56.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-24_18.21.56.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-24_18.21.57.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-24_18.21.57.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-24_18.21.59.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-24_18.21.59.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-10-24_18.22.07.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-10-24_18.22.07.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-11-01_09.10.28.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-11-01_09.10.28.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-11-01_09.10.57.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-11-01_09.10.57.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-11-05_08.40.14.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-11-05_08.40.14.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-11-05_08.56.05.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-11-05_08.56.05.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-11-05_16.20.42.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-11-05_16.20.42.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-11-05_16.33.30.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-11-05_16.33.30.jpg"
+        },
+        {
+          "file": "images/construcoes-mine/2025-11-05_16.36.41.jpg",
+          "thumb": "images/construcoes-mine/thumbs/2025-11-05_16.36.41.jpg"
+        }
+      ]
     }
   ]
 }
