@@ -14,6 +14,7 @@
 
   const lightbox = document.getElementById("lightbox");
   const lbImg = document.getElementById("lb-img");
+  const lbVideo = document.getElementById("lb-video");
   const lbCaption = document.getElementById("lb-caption");
   const lbClose = document.getElementById("lb-close");
   const lbPrev = document.getElementById("lb-prev");
@@ -34,15 +35,33 @@
     document.body.style.overflow = "hidden";
   }
 
+  function stopVideo() {
+    lbVideo.pause();
+    lbVideo.removeAttribute("src");
+    lbVideo.load();
+  }
+
   function closeLightbox() {
+    stopVideo();
     lightbox.hidden = true;
     document.body.style.overflow = "";
   }
 
   function showCurrent() {
-    const img = currentImages[currentIndex];
-    lbImg.src = img.file;
-    lbImg.alt = "";
+    const item = currentImages[currentIndex];
+    stopVideo();
+    if (item.type === "video") {
+      lbImg.hidden = true;
+      lbImg.removeAttribute("src");
+      lbVideo.hidden = false;
+      lbVideo.poster = item.thumb;
+      lbVideo.src = item.file;
+    } else {
+      lbVideo.hidden = true;
+      lbImg.hidden = false;
+      lbImg.src = item.file;
+      lbImg.alt = "";
+    }
     lbCaption.textContent = `${currentIndex + 1} / ${currentImages.length}`;
   }
 
@@ -92,7 +111,8 @@
     album.images.forEach((img, i) => {
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.setAttribute("aria-label", `Abrir imagem ${i + 1}`);
+      if (img.type === "video") btn.classList.add("is-video");
+      btn.setAttribute("aria-label", `${img.type === "video" ? "Abrir video" : "Abrir imagem"} ${i + 1}`);
       const im = document.createElement("img");
       im.src = img.thumb;
       im.loading = "lazy";

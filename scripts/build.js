@@ -10,7 +10,8 @@ const path = require("path");
 const ROOT = path.join(__dirname, "..");
 const IMAGES_DIR = path.join(ROOT, "images");
 const OUT_FILE = path.join(ROOT, "data", "albums.json");
-const EXTS = new Set([".jpg", ".jpeg", ".png", ".webp", ".gif"]);
+const EXTS = new Set([".jpg", ".jpeg", ".png", ".webp", ".gif", ".mp4", ".webm"]);
+const VIDEO_EXTS = new Set([".mp4", ".webm"]);
 
 function readMeta(albumDir) {
   const metaFile = path.join(albumDir, "album.json");
@@ -39,11 +40,16 @@ function buildAlbum(slug) {
     .sort();
 
   const images = files.map((file) => {
-    const hasThumb = fs.existsSync(path.join(thumbsDir, file));
-    return {
+    const isVideo = VIDEO_EXTS.has(path.extname(file).toLowerCase());
+    // video usa um poster .jpg com o mesmo nome em thumbs/
+    const thumbName = isVideo ? file.replace(/\.[^.]+$/, ".jpg") : file;
+    const hasThumb = fs.existsSync(path.join(thumbsDir, thumbName));
+    const item = {
       file: `images/${slug}/${file}`,
-      thumb: hasThumb ? `images/${slug}/thumbs/${file}` : `images/${slug}/${file}`,
+      thumb: hasThumb ? `images/${slug}/thumbs/${thumbName}` : `images/${slug}/${file}`,
     };
+    if (isVideo) item.type = "video";
+    return item;
   });
 
   return {
