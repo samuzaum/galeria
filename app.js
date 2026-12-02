@@ -105,26 +105,44 @@
     //   app.appendChild(p);
     // }
 
-    const grid = document.createElement("div");
-    grid.className = "photo-grid";
+    const videos = album.images.filter((m) => m.type === "video");
+    const photos = album.images.filter((m) => m.type !== "video");
 
-    album.images.forEach((img, i) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      if (img.type === "video") btn.classList.add("is-video");
-      btn.setAttribute("aria-label", `${img.type === "video" ? "Abrir video" : "Abrir imagem"} ${i + 1}`);
-      const im = document.createElement("img");
-      im.src = img.thumb;
-      im.loading = "lazy";
-      im.decoding = "async";
-      im.alt = "";
-      im.addEventListener("load", () => im.classList.add("loaded"));
-      btn.appendChild(im);
-      btn.addEventListener("click", () => openLightbox(album.images, i));
-      grid.appendChild(btn);
-    });
+    function buildGrid(items, extraClass) {
+      const grid = document.createElement("div");
+      grid.className = "photo-grid" + (extraClass ? " " + extraClass : "");
+      items.forEach((item, i) => {
+        const isVideo = item.type === "video";
+        const btn = document.createElement("button");
+        btn.type = "button";
+        if (isVideo) btn.classList.add("is-video");
+        btn.setAttribute("aria-label", `${isVideo ? "Abrir video" : "Abrir imagem"} ${i + 1}`);
+        const im = document.createElement("img");
+        im.src = item.thumb;
+        im.loading = "lazy";
+        im.decoding = "async";
+        im.alt = "";
+        im.addEventListener("load", () => im.classList.add("loaded"));
+        btn.appendChild(im);
+        btn.addEventListener("click", () => openLightbox(items, i));
+        grid.appendChild(btn);
+      });
+      return grid;
+    }
 
-    app.appendChild(grid);
+    function addSection(label, grid) {
+      if (label) {
+        const h = document.createElement("h2");
+        h.className = "section-label";
+        h.textContent = label;
+        app.appendChild(h);
+      }
+      app.appendChild(grid);
+    }
+
+    const hasBoth = videos.length > 0 && photos.length > 0;
+    if (videos.length) addSection(hasBoth ? "Vídeos" : "", buildGrid(videos, "video-grid"));
+    if (photos.length) addSection(hasBoth ? "Prints" : "", buildGrid(photos));
   }
 
   function fmtGames(n) {
